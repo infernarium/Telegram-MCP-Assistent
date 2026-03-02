@@ -1,7 +1,6 @@
 from aiogram import Router, types
 from aiogram.filters import Command
 
-from tg.config.bot_config import TG_BOT_CONFIG
 from tg.middleware.admin import AdminMiddleware
 
 
